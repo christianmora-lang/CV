@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Andres Mora</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --accent-color: #3498db;
+            --text-color: #333;
+            --bg-color: #f4f7f6;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 40px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+
+        header {
+            text-align: center;
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            margin: 0;
+            color: var(--primary-color);
+            font-size: 2.5rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .subtitle {
+            color: var(--accent-color);
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin-top: 5px;
+        }
+
+        .contact-info {
+            margin-top: 15px;
+            font-size: 0.9rem;
+        }
+
+        section {
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: var(--primary-color);
+            border-left: 5px solid var(--accent-color);
+            padding-left: 15px;
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+
+        .profile-text {
+            text-align: justify;
+        }
+
+        .skills-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 10px;
+            list-style: none;
+            padding: 0;
+        }
+
+        .skills-list li {
+            background: #e1e8ed;
+            padding: 8px 15px;
+            border-radius: 20px;
+            text-align: center;
+            font-weight: 500;
+        }
+
+        .project-card {
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid var(--accent-color);
+        }
+
+        .project-title {
+            font-weight: bold;
+            color: var(--primary-color);
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .education-item {
+            margin-bottom: 10px;
+        }
+
+        .date {
+            color: #7f8c8d;
+            font-size: 0.9rem;
+            font-style: italic;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 0.8rem;
+            color: #95a5a6;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                margin: 10px;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Andres Mora</h1>
+        <div class="subtitle">Estudiante de Desarrollo de Software</div>
+        <div class="contact-info">
+            📍 Quito, Ecuador | 📧 andresmora17092023@gmail.com | 📱 +593 95 977 6002
+        </div>
+    </header>
+
+    <section>
+        <h2>Perfil Profesional</h2>
+        <p class="profile-text">
+            Desarrollador de software en formación con 19 años de edad, apasionado por la creación de soluciones tecnológicas eficientes. Actualmente curso mis estudios en el <strong>Instituto Superior Tecnológico Vida Nueva</strong>. Poseo una base sólida en programación y gestión de datos, con un enfoque particular en el desarrollo de aplicaciones que resuelvan problemas del mundo real.
+        </p>
+    </section>
+
+    <section>
+        <h2>Educación</h2>
+        <div class="education-item">
+            <strong>Tecnología Superior en Desarrollo de Software</strong><br>
+            Instituto Superior Tecnológico Vida Nueva<br>
+            <span class="date">En curso</span>
+        </div>
+    </section>
+
+    <section>
+        <h2>Habilidades Técnicas</h2>
+        <ul class="skills-list">
+            <li>Python</li>
+            <li>SQL / Bases de Datos</li>
+            <li>Gestión de Datos</li>
+            <li>Lógica de Programación</li>
+            <li>Desarrollo Backend</li>
+            <li>HTML & CSS</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Proyectos Destacados</h2>
+        <div class="project-card">
+            <span class="project-title">Sistema de Ventas con Facturación Electrónica</span>
+            <p>Desarrollo integral de un sistema para la gestión comercial que incluye control de inventarios, registro de ventas y un módulo de facturación electrónica. Utilizando Python para la lógica de negocio y SQL para la persistencia de datos.</p>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2024 Andres Mora - Portafolio Profesional
+    </footer>
+</div>
+
+</body>
+</html>
